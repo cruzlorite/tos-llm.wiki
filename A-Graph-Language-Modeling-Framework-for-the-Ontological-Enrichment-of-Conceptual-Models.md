@@ -127,3 +127,33 @@
   - Finetuned embeddings + GNN capture both linguistic and structural graph info.
   - Contextual paths (k = 2) were optimal, enhancing predictive performance.
 
+## Discussion
+
+- **Objective**: Discuss GLaM4CM results, automation, cross-domain transfer, and applications.
+
+- **Results**:
+  - Predicts stereotypes without explicit rules (e.g., "event" and "role").
+  - Outperforms rule-based methods, which lack exhaustive coverage.
+
+- **Automation in ODCM**:
+  - Assists UML modelers with concept recommendations, not full automation.
+  - Data-driven approach > rule-based for relational accuracy (e.g., "Person" as "kind").
+
+- **Cross-Domain Transfer**:
+  - Achieves 65% accuracy in zero-shot scenarios.
+  - Comparable to industry models; will improve with more ODCM data and fine-tuning.
+
+- **Framework Flexibility**:
+  - Supports various PLMs (e.g., BERT, GPT) and GNNs (e.g., GCN, GATConv).
+  - Applicable across modeling languages with CKG transformation.
+
+- **Applications**:
+  - **AI-Based ODCM**: Recommends metamodel elements.
+  - **Domain Classification**: Uses embeddings for model clustering.
+  - **Semantic Search**: Enables ontologically rich model search.
+
+- **Threats to Validity**:
+  - **Data Size**: Small dataset mitigated with cross-validation.
+  - **Construct**: Avoided data leakage by limiting stereotype info to training nodes.
+  - **Internal**: Tuned parameters to prevent overfitting.
+  - **External**: Future work on diverse datasets for generalizability.
