@@ -41,4 +41,47 @@
 - **Paper Outline**:
   - Background (Sect. 2), advances (Sect. 3), contributions (Sect. 4), experimental results (Sect. 5), discussion (Sect. 6), and conclusion (Sect. 7).
 
+## BAckgroud
+
+- **Conceptual Knowledge Graphs (CKGs):**
+  - Conceptual models aid error detection, but traditional models (e.g., ER, UML) lack ontological semantics.
+  - Ontologies enhance models’ representation accuracy and semantic quality.
+  - Knowledge Graphs (KGs) link entities, supporting data integration and ML applications.
+  - CKGs are "ontologically enriched KGs" for representing conceptual models.
+
+- **Transformer-Based Node Classification:**
+  - Transformers (e.g., BERT) capture word context in NLP, trained via pretraining and fine-tuning.
+  - BERT adapts to graph data by encoding nodes as text, learning contextual node representations.
+  - Fine-tuning tasks (MLM, SC) use BERT embeddings for node labeling.
+
+- **Graph Neural Networks (GNNs):**
+  - GNNs use message passing for local/global node context, useful in social networks, biology, and KGs.
+  - Variants (GCN, GAT, GraphSAGE) offer diverse neighborhood aggregation.
+  - GNNs combined with BERT embeddings enrich node-specific information.
+
+## Related Work
+
+- **Ontological Category Prediction**:
+  - **Barcelos et al.**:
+    - Rule-based approach with 37 rules for UFO semantics to predict stereotypes for eight class categories.
+    - Accurate predictions in 15-20% of cases; often identifies correct stereotype in top 3.
+  - **Keet et al.**: Decision tree for DOLCE categories; foundational ontology enrichment noted by Trojahn et al.
+  - **Felipe et al.**: Mapping rules between Wordnet noun synsets and UFO constructs.
+  - **RDF2Vec/OWL2Vec**:
+    - RDF2Vec: Node embeddings with lexical terms, treating multi-word entities as single units.
+    - OWL2Vec: Adds word compositions and OWL constraints.
+  - **Junior et al.**: Classifies entities into top-level concepts with word embeddings and informal definitions.
+
+- **Word Embeddings for Conceptual Modeling**:
+  - **Efstathiou et al.**: Word2vec model on 15GB software engineering text.
+  - **Lopez et al.**: Word2vec model for model-driven engineering (MDE) and conceptual modeling.
+
+- **Synopsis of Contribution**:
+  - **Comparison with Barcelos et al.**:
+    - **Approach**: Barcelos is rule-based; this work uses deep learning on semantics and graph structure.
+    - **Scope**: Barcelos focuses on class stereotypes; this work includes relations.
+    - **Coverage**: Barcelos addresses eight classes; this work covers 21 classes, including rare ones.
+  - Comparative analysis with Barcelos et al. and embeddings from Efstathiou et al. and Lopez et al.
+
+## The GLaM4CM Framework
 
