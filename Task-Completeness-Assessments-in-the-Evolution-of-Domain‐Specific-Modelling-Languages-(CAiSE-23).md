@@ -2,23 +2,15 @@
 
 ## Abstract
 
-- **DSMLs**: Tailored languages for specific domains; essential in model-driven information systems; need evolution to stay relevant.
+- **Project Portfolio Management (PPM)**: Recognized as essential in businesses to structure and achieve corporate objectives.
+- **Progress Tracking**: PPM enables monitoring and evaluation of project portfolios, often through risk management techniques.
+- **Challenges in Prediction**: Due to portfolio complexity and uniqueness, predicting portfolio evolution and assessing the impact of changes on performance goals is increasingly difficult.
+- **Uncertainties**: Emerging uncertainties at each stage require portfolio managers to address new issues continuously.
+- **Focus on Execution Phase**: The paper emphasizes the execution phase of portfolio management.
+- **Proposed Solution**: Introduces a model-driven framework based on the "Physics of Decision" paradigm.
+- **Framework Goals**: Designed to add flexibility and enhance information interpretation in risk management, helping monitor portfolios effectively.
+- **Future Implications**: This framework could provide a foundation for developing next-generation information systems for project portfolio management.
 
-- **Aim**: Examine complexity and common issues in DSML evolution.
-
-- **Method**: 
-  - Quantitative study on a DSML for ethical, social, and environmental accounting.
-  - Used UML metamodel and Xtext grammar.
-  - 92 participants in 25 teams evolved the DSML to meet new requirements.
-
-- **Findings**:
-  - **Metamodel**: 1.25x higher completeness than grammar.
-    - Issues mostly with relationships and enumerations.
-  - **Grammar**: Incompletions in rule calls, cross-references, and cardinalities.
-  - Participants' perceptions matched observed difficulties.
-
-- **Contribution**: 
-  - Insights for DSML design, testing, and education.
 
 ## Introducction
 
