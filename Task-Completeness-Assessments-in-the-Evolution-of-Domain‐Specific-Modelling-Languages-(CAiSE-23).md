@@ -49,3 +49,27 @@
 
 - **Validation**:
   - Approach effectiveness to be shown through an example.
+
+## Related Work
+
+- **Limitations of Traditional Risk Management**:
+  - Effective with historical data and expertise, but inadequate for complex, dynamic environments.
+  - Shift needed towards flexibility and continuous learning.
+
+- **Uncertainty Management**:
+  - Focuses on adapting to unexpected changes rather than static risk control.
+  - Emphasizes ongoing monitoring of environmental changes.
+
+- **Sources of Uncertainty**:
+  - **Project-Level**: Changes within a project (e.g., resources, tasks); managed via simulations, models, and fuzzy logic.
+  - **Portfolio-Level**: Uncertainty from adding or modifying projects; simulations aid in risk assessment.
+  - **Organizational Complexity**: Structural, emergent, and sociopolitical complexities require context-sensitive risk management.
+  - **External Environment**: Influences from market, competition, and global shifts impact risk.
+
+- **Risk & Opportunity Management in PMIS**:
+  - Supports risk/opportunity management across project phases using simulation and fuzzy logic.
+
+- **POD Approach**:
+  - Models portfolio evolution through risks and opportunities using cause-effect relationships.
+  - Enables simulation of portfolio dynamics, applicable across planning and execution stages.
+
