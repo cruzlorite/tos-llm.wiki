@@ -40,6 +40,36 @@ The FAIR principles, introduced in 2016 to enhance the Findability, Accessibilit
   - Genomics application for semantic annotation and operational guidelines.
   - Discussion and conclusion.
 
+## FAIR Guiding Principles Summary
+
+### 1. Origin & Purpose
+- **Origin**: Proposed by Wilkinson et al., expanded by GO-FAIR.
+- **Goal**: Enhance dataset utility for human and machine use through **Findability, Accessibility, Interoperability, and Reusability** (FAIR).
+
+### 2. Findability
+- **Objective**: Make datasets easily discoverable.
+  - **F1**: **Unique Identifier** — Use a globally unique, persistent identifier (e.g., URI).
+  - **F2**: **Rich Metadata** — Metadata should be detailed, aiding discovery.
+  - **F3**: **Data Identifier in Metadata** — Metadata explicitly links to the dataset.
+  - **F4**: **Indexed in Searchable Resources** — (Meta)data should be searchable.
+
+### 3. Accessibility
+- **Objective**: Enable access to datasets, even if data is unavailable.
+  - **A1**: **Standard Communication Protocol** — Use open, free protocols with support for authorization as needed.
+  - **A2**: **Metadata Accessibility** — Metadata remains accessible even if data is not.
+
+### 4. Interoperability
+- **Objective**: Support integration with other datasets/systems.
+  - **I1**: **Standard Language** — Use a standard, interpretable data format.
+  - **I2**: **FAIR Vocabularies** — Use vocabularies that adhere to FAIR principles.
+  - **I3**: **Qualified References** — Provide meaningful links to related (meta)data.
+
+### 5. Reusability
+- **Objective**: Optimize datasets for reuse.
+  - **R1**: **Rich Metadata** — Metadata should be detailed and relevant.
+    - **R1.1**: **Data Usage License** — Specify usage rights and legal terms.
+    - **R1.2**: **Provenance Information** — Include data origins and history.
+    - **R1.3**: **Community Standards** — Follow standards for data compatibility.
 
 
 
