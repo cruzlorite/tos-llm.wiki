@@ -85,3 +85,45 @@
 
 ## The GLaM4CM Framework
 
+- **Framework Overview**: End-to-end system for training/fine-tuning language models and GNNs.
+
+- **CKG Transformation & Context Generation**:
+  - **OntoUML to CKG**: Transforms OntoUML model into a CKG with simplified node attributes (label, stereotype).
+  - **Neighbor Context**: Creates node data with paths to neighbors within specified hops to enhance contextual info.
+
+- **Problem Definition**:
+  - **Node Stereotype Prediction**: Uses language models to embed node text and GNNs for node classification.
+
+- **GLaM4CM Architecture**:
+  - **Data Preparation**: Splits nodes (80% training, 20% testing), masking labels in MLM tasks.
+  - **Training**: Finetunes BERT for Masked Language Modeling (MLM) and Sequence Classification (SC).
+  - **GNN Node Classification**: Uses BERT embeddings with GNNs to integrate graph structure.
+
+## Framework Evaluation Summary
+
+- **Dataset & Setup**:
+  - **Dataset**: 144 OntoUML models, evaluating four, 21, and eight frequent stereotypes.
+  - **Node Paths**: Tested max hops (k = 1, 2, 3); k = 0 (no contextual info).
+  - **Embeddings**: Compared BERT (pre-trained), GLoVE, finetuned MLM, SC, and combined MLM+SC.
+
+- **Model & Hyperparameters**:
+  - **GNN Model**: GraphSage with two layers, learning rate = 0.01.
+  - **Validation**: Five-fold cross-validation for robustness.
+
+- **Results**:
+  - **Seen Graphs**:
+    - Finetuned embeddings + GNN improved accuracy, especially with k = 2.
+    - Accuracy up to 83.1% (MLM+SC+GNN) vs. 57.4% (baseline GLoVE).
+  - **Unseen Graphs**:
+    - Finetuned embeddings generalized better, with accuracy up by 20%.
+    - Limited accuracy gain on unseen graphs compared to seen.
+
+- **Comparison with Rule-Based Approach**:
+  - Outperformed rule-based method significantly:
+    - **Accuracy@1** and **Accuracy@2** up by over 60%.
+    - **Accuracy@3** improved by 4%.
+
+- **Conclusions**:
+  - Finetuned embeddings + GNN capture both linguistic and structural graph info.
+  - Contextual paths (k = 2) were optimal, enhancing predictive performance.
+
