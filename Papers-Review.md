@@ -1,6 +1,55 @@
-# Where Are the Readings Behind Your Concept Maps? Annotation-driven
+# Ontological Representation of FAIR Principles: A Blueprint for FAIRer Data Sources (CAiSE 23)
 
-Concept maps are valuable tools in education and business, helping organize and structure knowledge by visualizing ideas and relationships. However, a challenge arises because the rationale behind the mapped concepts is often implicit, making it hard to trace them back to specific source material. This study introduces an annotation-driven approach to concept mapping, enabling learners to link concepts directly to text annotations, thus enhancing traceability and strategic reading, and testing this approach with a modified version of CmapTools.
+The FAIR principles, introduced in 2016 to enhance the Findability, Accessibility, Interoperability, and Reuse of datasets, have become widely adopted but still face challenges in consistent application. This research proposes the OntoUML FAIR Principles Schema, an ontological framework that clarifies ambiguous aspects of FAIR guidelines for better implementation. The schema, tested on genomic data, serves as a template for designing FAIR classification strategies and contributes to existing data guidelines.
+
+## Paper structure
+### Introduction
+
+- **Background on FAIR Principles**:
+  - Since 2016, the FAIR (Findable, Accessible, Interoperable, Reusable) principles have been widely adopted in academia and industry, leading to various initiatives for FAIR-compliant implementations.
+
+- **Implementation Challenges**:
+  - Inconsistent interpretation of FAIR principles has led to diverse, potentially incompatible implementations due to:
+    - Lack of specific definitions for implementation.
+    - Limited detail on the intentions and implications in the original FAIR paper.
+
+- **Need for Clarity in FAIR Principles**:
+  - Some authors of the original FAIR paper later clarified the principles' intended interpretations and implementation guidelines to address three main questions:
+    1. Current FAIRness of a resource.
+    2. Target FAIRness level.
+    3. Steps for improving FAIRness.
+
+- **Role of Ontologies**:
+  - Ontologies help in clarifying and sharing complex concepts. **OntoUML** is used as an ontologically-founded language (based on Unified Foundational Ontology) to represent FAIR principles for this purpose.
+
+- **Research Objective**:
+  - Propose the **OntoUML FAIR Principles Schema** to model FAIR principles ontologically, supporting clearer interpretations and applications.
+
+- **Contributions of OntoUML FAIR Schema**:
+  - Provides a shared interpretation of FAIR principles.
+  - Offers a controlled vocabulary for semantic annotations.
+  - Serves as a basis for FAIR evaluation metrics.
+  - Supplies guidelines for operationalizing FAIR principles.
+
+- **Schema Benefits**:
+  - Enhances semantic annotations, making FAIR principles explicit to both humans and machines, and supports interoperability in information systems.
+
+- **Paper Organization**:
+  - Overview of FAIR principles.
+  - Explanation of OntoUML and schema.
+  - Genomics application for semantic annotation and operational guidelines.
+  - Discussion and conclusion.
+
+
+
+
+
+
+
+
+
+
+
 
 CAiSE 23
 --------
