@@ -40,37 +40,72 @@ The FAIR principles, introduced in 2016 to enhance the Findability, Accessibilit
   - Genomics application for semantic annotation and operational guidelines.
   - Discussion and conclusion.
 
-## FAIR Guiding Principles Summary
+### FAIR Guiding Principles Summary
 
-### 1. Origin & Purpose
+#### 1. Origin & Purpose
 - **Origin**: Proposed by Wilkinson et al., expanded by GO-FAIR.
 - **Goal**: Enhance dataset utility for human and machine use through **Findability, Accessibility, Interoperability, and Reusability** (FAIR).
 
-### 2. Findability
+#### 2. Findability
 - **Objective**: Make datasets easily discoverable.
   - **F1**: **Unique Identifier** — Use a globally unique, persistent identifier (e.g., URI).
   - **F2**: **Rich Metadata** — Metadata should be detailed, aiding discovery.
   - **F3**: **Data Identifier in Metadata** — Metadata explicitly links to the dataset.
   - **F4**: **Indexed in Searchable Resources** — (Meta)data should be searchable.
 
-### 3. Accessibility
+#### 3. Accessibility
 - **Objective**: Enable access to datasets, even if data is unavailable.
   - **A1**: **Standard Communication Protocol** — Use open, free protocols with support for authorization as needed.
   - **A2**: **Metadata Accessibility** — Metadata remains accessible even if data is not.
 
-### 4. Interoperability
+#### 4. Interoperability
 - **Objective**: Support integration with other datasets/systems.
   - **I1**: **Standard Language** — Use a standard, interpretable data format.
   - **I2**: **FAIR Vocabularies** — Use vocabularies that adhere to FAIR principles.
   - **I3**: **Qualified References** — Provide meaningful links to related (meta)data.
 
-### 5. Reusability
+#### 5. Reusability
 - **Objective**: Optimize datasets for reuse.
   - **R1**: **Rich Metadata** — Metadata should be detailed and relevant.
     - **R1.1**: **Data Usage License** — Specify usage rights and legal terms.
     - **R1.2**: **Provenance Information** — Include data origins and history.
     - **R1.3**: **Community Standards** — Follow standards for data compatibility.
 
+#### OntoUML Overview
+- **Foundations**: Based on Unified Foundational Ontology (UFO), providing formal ontological distinctions.
+- **Types of Endurants**:
+  - **Kinds**: Fundamental, essential properties (rigid types).
+  - **Subkinds**: Subdivisions of kinds, capturing more specific essential traits.
+  - **Phases & Roles**: Represent contingent (anti-rigid) properties; e.g., ‘being a puppy’ (Phase) and ‘being a husband’ (Role).
+- **Sortals vs. Non-Sortals**:
+  - **Sortals**: Identity and individuation principles (e.g., Kinds, Subkinds).
+  - **Non-Sortals**: Shared properties across multiple kinds.
+
+#### Relationships and Dependencies
+- **Relators**: Clusters of relational properties binding entities (e.g., enrollments).
+  - **Existential/External Dependence**: Differentiates relationships; objects are distinct but interdependent.
+- **RoleMixins**: Role classifications that span multiple kinds.
+- **Components & Collectives**: Objects have parts; collectives feature uniform functional roles.
+
+#### Applying OntoUML to FAIR Principles
+- **Findability & Interoperability**:
+  - **Data & Metadata**: Data is collective; metadata describes context, forming a recursive chain that stops at Ground Data.
+  - **Identifiers**: Data is assigned IDs via Identification Services for interoperability.
+  - **Community Standards**: Data models align with community consensus for standards.
+
+- **Accessibility**:
+  - **Access Requirements**: Defines Open vs. Restricted Data with machine-readable access contracts.
+  - **Protocols**: Requires authorization/authentication protocols governed by standards.
+
+- **Reusability**:
+  - **Rich Metadata**: Community-standardized metadata for relevance and provenance.
+  - **Licensing**: Data usage licenses directed at target communities.
+
+#### OntoUML FAIR Schema as an Ontology
+- **Ontology Definitions**:
+  - **Ontological Unpacking**: Reveals foundational ontology in FAIR.
+  - **Formal Specification**: OntoUML model captures FAIR as a shared conceptualization.
+  - **OWL Knowledge Base**: OntoUML enables OWL generation, though this interpretation is debated.
 
 
 
